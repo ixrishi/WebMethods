@@ -1294,7 +1294,6 @@
 </MAPINVOKE>
 </MAP>
 </RETRY>
-</SEQUENCE>
 
 <MAP TIMEOUT="" MODE="STANDALONE">
   <COMMENT></COMMENT>
@@ -1464,6 +1463,7 @@
 <MAPDELETE FIELD="/inputDoc;2;0">
 </MAPDELETE>
 </MAP>
+</SEQUENCE>
 
 <SEQUENCE TIMEOUT="" EXIT-ON="FAILURE" FORM="CATCH">
   <COMMENT></COMMENT>
@@ -1544,7 +1544,7 @@
 
 <Values version="2.0">
   <array name="xml" type="value" depth="1">
-    <value>Result</value>
+    <value>outputDoc</value>
   </array>
   <record name="type" javaclass="com.wm.util.Values">
     <value name="node_type">field</value>
